@@ -33,7 +33,7 @@
 **🔥 [Will It Grow? California wildfires](https://github.com/pavan-nuthi/sta221-wildfire)**<br>
 <sub>Team of 4 · STA 221</sub>
 
-Predicts which California fires reach 300 acres. I built the random forests (**ROC-AUC 0.83** on 2021–2024 fires), plus the SHAP, risk-map and calibration figures.
+Predicts which California fires reach 300 acres. Built the random forests (**ROC-AUC 0.83** on 2021–2024 fires), plus the SHAP, risk-map and calibration figures.
 
 `Python` `scikit-learn` `SHAP`
 
@@ -55,7 +55,7 @@ RAG that enforces Bell–LaPadula and role-based access at login (JWT), retrieva
 **🌽 Cornstellation**<br>
 <sub>🏆 Best Use of Nemotron, Hack the Harvest · team of 4</sub>
 
-Grain vs. silage maize classification from Sentinel-1/2 time series. I built the Random Forest + NVIDIA Nemotron backend, where an agent gathers weather, elevation and public-record evidence for each prediction.
+Grain vs. silage maize classification from Sentinel-1/2 time series. Built the Random Forest + NVIDIA Nemotron backend, where an agent gathers weather, elevation and public-record evidence for each prediction.
 
 `Python` `Random Forest` `Nemotron`
 
