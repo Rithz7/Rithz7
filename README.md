@@ -87,7 +87,7 @@ QLoRA fine-tuning of Qwen models with a RAG knowledge layer and a Streamlit app 
 **🚆 [Amtrak delay analysis](https://github.com/Rithz7/Amtrak-delay-analyzer)**<br>
 <sub>Team of 4 · STA 220</sub>
 
-I built the cron-run API scraper (**2.3M+ records** into SQLite), the SQL queries and a Random Forest delay model (**R² 0.78**, MAE 8 min).
+Built the cron-run API scraper (**2.3M+ records** into SQLite), the SQL queries and a Random Forest delay model (**R² 0.78**, MAE 8 min).
 
 `Python` `SQLite` `scikit-learn`
 
