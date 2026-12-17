@@ -1,4 +1,4 @@
-# Hi, I'm Rithvik Rahul Prabhakaran
+# Hi, I'm Rithvik Rahul 
 
 M.S. Computer Science student at UC Davis (expected June 2028). I build LLM applications and ML models: retrieval systems, agent tooling, and tabular and satellite-data classifiers.
 
