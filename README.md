@@ -105,6 +105,16 @@ Built the cron-run API scraper (**2.3M+ records** into SQLite), the SQL queries 
 </table>
 
 <h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-stats-dark.svg">
+  <img alt="GitHub Statistics" src="assets/h-stats-light.svg" height="40">
+</picture></h3>
+
+<p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="Most used languages across my public repositories" src="assets/stats-light.svg" width="560">
+</picture></p>
+
+<h3><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-pubs-dark.svg">
   <img alt="Publications" src="assets/h-pubs-light.svg" height="40">
 </picture></h3>
