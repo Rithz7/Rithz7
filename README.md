@@ -6,7 +6,6 @@
 <p align="center">
   <a href="https://linkedin.com/in/rithvikrahul"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://rithvik-portfolio-ejfm.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://public.tableau.com/app/profile/rithvik.rahul/viz/CaliforniaWildfireEscalationDashboard/WillItGrowCaliforniawildfireescalation1992-2024"><img src="https://img.shields.io/badge/Tableau_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau dashboard"></a>
   <a href="mailto:rrprabh@ucdavis.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -34,9 +33,9 @@
 **🔥 [Will It Grow? California wildfires](https://github.com/pavan-nuthi/sta221-wildfire)**<br>
 <sub>Team of 4 · STA 221</sub>
 
-Predicts which California fires reach 300 acres. I built the random forests (**ROC-AUC 0.83** on 2021–2024 fires), SHAP and calibration figures, and a [Tableau dashboard](https://public.tableau.com/app/profile/rithvik.rahul/viz/CaliforniaWildfireEscalationDashboard/WillItGrowCaliforniawildfireescalation1992-2024) of 283K fires.
+Predicts which California fires reach 300 acres. I built the random forests (**ROC-AUC 0.83** on 2021–2024 fires), plus the SHAP, risk-map and calibration figures.
 
-`Python` `scikit-learn` `SHAP` `Tableau`
+`Python` `scikit-learn` `SHAP`
 
 </td>
 <td width="50%" valign="top">
