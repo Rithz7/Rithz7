@@ -1,22 +1,28 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Rithvik Rahul: M.S. Computer Science at UC Davis, LLM apps and machine learning" src="assets/banner-light.svg" width="100%">
+  <img alt="Hi, I'm Rithvik Rahul. M.S. CS at UC Davis, LLM apps and machine learning" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
-  <a href="https://linkedin.com/in/rithvikrahul"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://rithvik-portfolio-ejfm.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:rrprabh@ucdavis.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://linkedin.com/in/rithvikrahul"><img src="https://img.shields.io/badge/LinkedIn-25243d?style=for-the-badge&logo=linkedin&logoColor=f4b770" alt="LinkedIn"></a>
+  <a href="https://rithvik-portfolio-ejfm.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-25243d?style=for-the-badge&logo=vercel&logoColor=f4b770" alt="Portfolio"></a>
+  <a href="mailto:rrprabh@ucdavis.edu"><img src="https://img.shields.io/badge/Email-25243d?style=for-the-badge&logo=gmail&logoColor=f4b770" alt="Email"></a>
 </p>
 
-### 👋 About me
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-about-dark.svg">
+  <img alt="About me" src="assets/h-about-light.svg" height="40">
+</picture></h3>
 
 - 🎓 M.S. Computer Science at **UC Davis** (expected June 2028)
 - 🧠 I build **LLM applications** (RAG, MCP, agents) and **ML models**
 - 📄 Co-author of two ML papers
 - 🔭 Looking for **Summer 2027 ML / AI engineering internships** and **full-time roles from June 2028**
 
-### 🛠️ Tech stack
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg">
+  <img alt="Tech stack" src="assets/h-stack-light.svg" height="40">
+</picture></h3>
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,java,tensorflow,sklearn,fastapi,spring,postgres,sqlite,graphql,aws,docker,git&perline=12" alt="Python, Java, TensorFlow, scikit-learn, FastAPI, Spring, PostgreSQL, SQLite, GraphQL, AWS, Docker, Git">
@@ -24,7 +30,10 @@
 
 **Also:** RAG · MCP · NVIDIA Nemotron · Llama 3 · Ollama · pgvector · PyCaret · Streamlit · Tableau
 
-### 🚀 Featured projects
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg">
+  <img alt="Featured projects" src="assets/h-projects-light.svg" height="40">
+</picture></h3>
 
 <table>
 <tr>
@@ -95,7 +104,10 @@ Built the cron-run API scraper (**2.3M+ records** into SQLite), the SQL queries 
 </tr>
 </table>
 
-### 📄 Publications
+<h3><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-pubs-dark.svg">
+  <img alt="Publications" src="assets/h-pubs-light.svg" height="40">
+</picture></h3>
 
 - **OptiML Suite: Streamlined Solutions for Data-Driven Model Development**, Proc. ICRDCT 2025, SciTePress · [code](https://github.com/Rithz7/OptiML-master)
 - **Addressing the Limitation of VGG19 in Pneumonia Detection using DenseNet Model-201**, NCRRAC 2024
