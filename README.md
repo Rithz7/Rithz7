@@ -12,7 +12,7 @@
 ### 👋 About me
 
 - 🎓 M.S. Computer Science at **UC Davis** (expected June 2028), TA for ECS 032B
-- 🧠 I build **LLM applications** (RAG, MCP, agents) and **ML models** on tabular and satellite data
+- 🧠 I build **LLM applications** (RAG, MCP, agents) and **ML models**
 - 📄 Co-author of two ML papers
 - 🔭 Looking for **Summer 2027 ML / AI engineering internships** and **full-time roles from June 2028**
 
